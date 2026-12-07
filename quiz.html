@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiz | One Industry, Two Standards</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<style>
+
+:root{--cream:#F6F1E8;--ink:#1A1A1A;--burgundy:#6B1D2A;--navy:#1C2A4A;--gold:#C4A35A;--blush:#E8D5C4;--white:#fff;}
+*{box-sizing:border-box}
+.site-main{width:100%;max-width:100%;overflow-x:hidden;margin:0;}
+.site-main{background:var(--cream);color:var(--ink);font-family:Inter,Helvetica,Arial,sans-serif;line-height:1.65;font-size:16px;}
+.wrap{width:100%;max-width:920px;margin:0 auto;padding:28px 24px 48px;min-width:0;}
+h1,h2,h3,p,li,a,button,summary,.cta,.card,.org,.source,.notice,.deck,.q,.result,.bar-top,.opts,.small{overflow-wrap:break-word;word-wrap:break-word;word-break:break-word;max-width:100%;}
+h1,h2,h3,.cta,button,a,summary{white-space:normal;}
+img,iframe,video,svg,.img{max-width:100%;}
+.img{width:100%;height:auto;display:block;margin:0 0 20px;}
+h1{font-family:"Playfair Display",Georgia,serif;font-weight:600;font-size:2.4rem;line-height:1.2;margin:0 0 12px;color:var(--navy);}
+h2{font-family:"Playfair Display",Georgia,serif;font-weight:600;font-size:1.55rem;margin:32px 0 12px;color:var(--burgundy);}
+h3{font-family:"Playfair Display",Georgia,serif;font-weight:600;font-size:1.2rem;margin:0 0 8px;color:var(--navy);}
+p{margin:0 0 16px;}
+.notice{font-size:.92rem;background:#fff;border-left:3px solid var(--gold);padding:12px 16px;margin:0 0 24px;color:#333;}
+.deck{font-size:1.15rem;color:#333;margin-bottom:20px;}
+.hero-rule{height:4px;width:80px;max-width:100%;background:linear-gradient(90deg,var(--burgundy),var(--gold),var(--navy));margin:0 0 22px;}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0 28px;min-width:0;}
+.card{background:#fff;border:1px solid var(--blush);padding:20px 22px;border-top:4px solid var(--burgundy);min-width:0;}
+.card:nth-child(2){border-top-color:var(--navy);}
+.cta{display:inline-block;background:var(--burgundy);color:#fff!important;text-decoration:none;padding:12px 20px;margin:8px 12px 8px 0;border-radius:2px;font-weight:500;box-sizing:border-box;cursor:pointer;}
+.cta.secondary{background:var(--navy);}
+.cta:hover{opacity:.9}
+.split{display:grid;grid-template-columns:1fr 4px 1fr;gap:0;margin:24px 0;min-width:0;max-width:100%;}
+.split .col{padding:24px;min-width:0;}
+.split .left{background:var(--burgundy);color:#fff;}
+.split .right{background:var(--navy);color:#fff;}
+.split .rule{background:var(--gold);}
+.split h2{color:var(--gold);margin-top:0;}
+.split p{color:#fff;}
+details{background:#fff;border:1px solid var(--blush);padding:14px 18px;margin:0 0 12px;}
+details summary{cursor:pointer;font-weight:600;color:var(--navy);}
+.q{background:#fff;border:1px solid var(--blush);padding:18px 20px;margin:0 0 16px;min-width:0;}
+.q p.stem{font-weight:600;margin-bottom:10px;}
+.opts{margin:0 0 10px;}
+.reveal{display:none;background:var(--blush);padding:12px 14px;margin-top:8px;}
+.reveal.show{display:block;}
+button.opt,button.pos{display:block;width:100%;text-align:left;margin:6px 0;padding:8px 12px;border:1px solid var(--blush);background:#fff;cursor:pointer;font:inherit;box-sizing:border-box;}
+button.opt:hover,button.pos:hover,button.opt[aria-pressed="true"],button.pos[aria-pressed="true"]{border-color:var(--gold);background:#fff8ee;}
+.spectrum{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0;min-width:0;}
+button.pos{width:auto;flex:1 1 120px;min-width:0;text-align:center;}
+.org,.source{background:#fff;border:1px solid var(--blush);padding:16px 18px;margin:0 0 14px;min-width:0;}
+a{color:var(--burgundy);}
+.small{font-size:.9rem;color:#444;}
+ul{padding-left:1.2em;}
+li{margin:0 0 10px;}
+#menti-wrap{width:100%;max-width:100%;min-height:620px;border:1px solid var(--blush);background:#fff;margin:0 0 16px;}
+#menti-frame{width:100%;max-width:100%;height:620px;border:0;background:#fff;display:block;}
+@media(max-width:700px){
+  .wrap{padding:20px 16px 48px;}
+  .cards{grid-template-columns:1fr;}
+  h1{font-size:1.85rem;}
+  .split{grid-template-columns:1fr;}
+  .split .rule{height:4px;width:100%;}
+  .split .col{padding:18px 16px;}
+  .card,.org,.source,.q,.result,.notice,details{padding-left:16px;padding-right:16px;}
+  .cta{display:block;width:100%;margin:8px 0;text-align:center;}
+  button.pos{flex:1 1 100%;width:100%;min-width:0;}
+  #menti-wrap{min-height:0;}
+  #menti-frame{height:480px;}
+}
+
+details.ans{background:#E8D5C4;padding:12px 14px;margin-top:8px;}
+details.ans summary{cursor:pointer;font-weight:600;color:#1C2A4A;}
+.result{background:#fff;border:1px solid var(--blush);padding:18px 20px;margin:0 0 16px;min-width:0;max-width:100%;}
+.result p.stem{font-weight:600;margin-bottom:6px;}
+.bar-item{margin:10px 0 0;min-width:0;max-width:100%;}
+.bar-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;font-size:.95rem;flex-wrap:nowrap;min-width:0;}
+.bar-top > span:first-child{min-width:0;flex:1 1 auto;overflow-wrap:break-word;word-break:break-word;}
+.bar-top .n{white-space:nowrap;flex:0 0 auto;color:#444;font-size:.9rem;}
+.bar{height:12px;background:#f0e6da;border-radius:2px;overflow:hidden;margin-top:4px;max-width:100%;}
+.bar > span{display:block;height:100%;background:var(--burgundy);border-radius:2px;max-width:100%;}
+.bar-item:nth-child(odd) .bar > span{background:var(--navy);}
+.bar-item:nth-child(3n) .bar > span{background:var(--gold);}
+.bar > span.zero{width:0;background:transparent;}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="23 48.667 155.017 103.333" role="img" aria-label="One Industry, Two Standards">
+  <path fill="#000002" d="M23 100.334c0-28.535 23.132-51.667 51.667-51.667 28.534 0 51.666 23.132 51.666 51.667S103.201 152 74.667 152C46.132 152 23 128.869 23 100.334Z"/>
+  <path fill="#000002" d="M126.333 48.667a51.666 51.666 0 1 1 0 103.333V48.667Z"/>
+</svg></span>
+      <span class="brand-text">One Industry,<br>Two Standards</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <ul class="nav" id="site-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="first-impressions.html">First Impressions</a></li>
+          <li><a href="quiz.html" aria-current="page">Quiz</a></li>
+          <li><a href="laws-and-ngos.html">Laws & NGOs</a></li>
+          <li><a href="myths.html">Myths</a></li>
+          <li><a href="two-standards.html">Two Standards</a></li>
+          <li><a href="voices.html">Voices</a></li>
+          <li><a href="sex-work-qa.html">Sex Work Q&A</a></li>
+          <li><a href="sources.html">Sources</a></li>
+    </ul>
+  </div>
+</header>
+
+<main class="site-main">
+
+<div class="wrap">
+
+<div class="hero-rule"></div>
+<h1>How much do you know?</h1>
+<p class="deck">This short quiz is based on the law and research used on this site. After the questions, you can see how 51 people answered the team's Google Form. Those figures are form responses, not interviews with sex workers, and they are not official statistics.</p>
+<p><a href="#form-results">Skip to the form results</a></p>
+
+<div class="q" id="q1">
+  <p class="stem">Q1. In Hong Kong, is selling sex between consenting adults itself a criminal offence?</p>
+  <div class="opts">
+    <button class="opt" type="button">A. Yes, it is always illegal.</button>
+    <button class="opt" type="button">B. No. The act of prostitution itself is not a crime, but many related activities are.</button>
+    <button class="opt" type="button">C. Only buying sex is illegal.</button>
+  </div>
+  <details class="ans"><summary>Show the answer</summary><p>Answer: B. The government has stated that the act of prostitution itself is not illegal. What the Crimes Ordinance (Cap. 200) mainly targets includes public soliciting, keeping a vice establishment, and living on the earnings of another person's prostitution.</p></details>
+</div>
+
+<div class="q" id="q2">
+  <p class="stem">Q2. When can premises be treated as a "vice establishment"?</p>
+  <div class="opts">
+    <button class="opt" type="button">A. Whenever any sex work takes place there.</button>
+    <button class="opt" type="button">B. Only if a sign is displayed.</button>
+    <button class="opt" type="button">C. When the place is used wholly or mainly by two or more people for prostitution, or for organising prostitution.</button>
+  </div>
+  <details class="ans"><summary>Show the answer</summary><p>Answer: C. Under section 117(3) of the Crimes Ordinance, one person working alone is outside that definition. This is the legal basis of the so-called one-person setting.</p></details>
+</div>
+
+<div class="q" id="q3">
+  <p class="stem">Q3. Which of these is an offence in a public place?</p>
+  <div class="opts">
+    <button class="opt" type="button">A. Paying an adult for sex.</button>
+    <button class="opt" type="button">B. Soliciting, or loitering in order to solicit, for an immoral purpose.</button>
+    <button class="opt" type="button">C. Reading about sex work online.</button>
+  </div>
+  <details class="ans"><summary>Show the answer</summary><p>Answer: B. Section 147 makes soliciting or loitering to solicit in public, or in view of the public, an offence.</p></details>
+</div>
+
+<div class="q" id="q4">
+  <p class="stem">Q4. Rosalind Gill's account of postfeminism is most useful here because it:</p>
+  <div class="opts">
+    <button class="opt" type="button">A. Proves that all sex work is empowering.</button>
+    <button class="opt" type="button">B. Describes a sensibility that emphasises individualism, choice, and empowerment—which we use to test the first research question.</button>
+    <button class="opt" type="button">C. Is a study of male sex workers in Hong Kong.</button>
+  </div>
+  <details class="ans"><summary>Show the answer</summary><p>Answer: B. Gill (2007) is the theoretical starting point for asking how far "choice" and "empowerment" actually explain women's situations in Hong Kong.</p></details>
+</div>
+
+<div class="q" id="q5">
+  <p class="stem">Q5. According to Travis Kong's research with female sex workers in Hong Kong, their main problems were:</p>
+  <div class="opts">
+    <button class="opt" type="button">A. The work itself, which they described as unskilled.</button>
+    <button class="opt" type="button">B. A lack of any skill or agency.</button>
+    <button class="opt" type="button">C. Stigma, surveillance, and danger at work—while the work itself involved skilled emotional labour.</button>
+  </div>
+  <details class="ans"><summary>Show the answer</summary><p>Answer: C. Kong (2006), based on interviews, is one of the local studies that grounds both of our questions. We did not repeat those interviews ourselves.</p></details>
+</div>
+
+
+<section id="form-results">
+<h2>What 51 respondents said</h2>
+<p>These results come from the team's Google Form. Every question received 51 responses. On question 4, three options were listed twice with different capitalization; those duplicates are combined below.</p>
+
+<div class="result">
+  <p class="stem">1. Which group do you think faces greater social stigma in Hong Kong?</p>
+  <p class="small">51 responses</p>
+  <div class="bar-item"><div class="bar-top"><span>Female sex workers</span><span class="n">25 (49%)</span></div><div class="bar" aria-hidden="true"><span style="width:49%"></span></div></div>
+  <div class="bar-item"><div class="bar-top"><span>Both face equal stigma</span><span class="n">18 (35.3%)</span></div><div class="bar" aria-hidden="true"><span style="width:35.3%"></span></div></div>
+  <div class="bar-item"><div class="bar-top"><span>Male sex workers</span><span class="n">5 (9.8%)</span></div><div class="bar" aria-hidden="true"><span style="width:9.8%"></span></div></div>
+  <div class="bar-item"><div class="bar-top"><span>Not sure</span><span class="n">3 (5.9%)</span></div><div class="bar" aria-hidden="true"><span style="width:5.9%"></span></div></div>
+</div>
+
+<div class="result">
+  <p class="stem">2. According to existing research, what is one of the main reasons people enter sex work?</p>
+  <p class="small">51 responses</p>
+  <div class="bar-item"><div class="bar-top"><span>Economic necessity and financial pressure</span><span class="n">31 (60.8%)</span></div><div class="bar" aria-hidden="true"><span style="width:60.8%"></span></div></div>
+  <div class="bar-item"><div class="bar-top"><span>Easy money and luxury lifestyles</span><span class="n">12 (23.5%)</span></div><div class="bar" aria-hidden="true"><span style="width:23.5%"></span></div></div>
+  <div class="bar-item"><div class="bar-top"><span>Criminal involvement</span><span class="n">5 (9.8%)</span></div><div class="bar" aria-hidden="true"><span style="width:9.8%"></span></div></div>
+  <div class="bar-item"><div class="bar-top"><span>Lack of education only</span><span class="n">3 (5.9%)</span></div><div class="bar" aria-hidden="true"><span style="width:5.9%"></span></div></div>
+</div>
+
+<div class="result">
+  <p class="stem">3. Which of the following is more likely to be viewed negatively by society?</p>
+  <p class="small">51 responses</p>
+  <div class="bar-item"><div class="bar-top"><span>A woman selling sexual services</span><span class="n">23 (45.1%)</span></div><div class="bar" aria-hidden="true"><span style="width:45.1%"></span></div></div>
+  <div class="bar-item"><div class="bar-top"><span>Both are viewed equally negatively</span><span class="n">20 (39.2%)</span></div><div class="bar" aria-hidden="true"><span style="width:39.2%"></span></div></div>
+  <div class="bar-item"><div class="bar-top"><span>A man selling sexual services</span><span class="n">8 (15.7%)</span></div><div class="bar" aria-hidden="true"><span style="width:15.7%"></span></div></div>
+  <div class="bar-item"><div class="bar-top"><span>Neither</span><span class="n">0 (0%)</span></div><div class="bar" aria-hidden="true"><span class="zero"></span></div></div>
+</div>
+
+<div class="result">
+  <p class="stem">4. What does "sexual autonomy" mean?</p>
+  <p class="small">51 responses. Combined from options that were listed twice with different capitalization.</p>
+  <div class="bar-item"><div class="bar-top"><span>The right to make informed decisions about one's own body and sexual activities</span><span class="n">41 (80.4%)</span></div><div class="bar" aria-hidden="true"><span style="width:80.4%"></span></div></div>
+  <div class="bar-item"><div class="bar-top"><span>The freedom to ignore social norms</span><span class="n">6 (11.8%)</span></div><div class="bar" aria-hidden="true"><span style="width:11.8%"></span></div></div>
+  <div class="bar-item"><div class="bar-top"><span>The ability to profit from sexuality</span><span class="n">4 (7.8%)</span></div><div class="bar" aria-hidden="true"><span style="width:7.8%"></span></div></div>
+</div>
+
+<div class="result">
+  <p class="stem">5. Which statement best reflects a postfeminist view of sex work?</p>
+  <p class="small">51 responses</p>
+  <div class="bar-item"><div class="bar-top"><span>Sex work may be a form of empowerment if it reflects individual choice and economic independence.</span><span class="n">35 (68.6%)</span></div><div class="bar" aria-hidden="true"><span style="width:68.6%"></span></div></div>
+  <div class="bar-item"><div class="bar-top"><span>Sex work should always be prohibited.</span><span class="n">8 (15.7%)</span></div><div class="bar" aria-hidden="true"><span style="width:15.7%"></span></div></div>
+  <div class="bar-item"><div class="bar-top"><span>Sex work can never be empowering.</span><span class="n">4 (7.8%)</span></div><div class="bar" aria-hidden="true"><span style="width:7.8%"></span></div></div>
+  <div class="bar-item"><div class="bar-top"><span>Women who engage in sex work have no agency.</span><span class="n">4 (7.8%)</span></div><div class="bar" aria-hidden="true"><span style="width:7.8%"></span></div></div>
+</div>
+</section>
+
+<p>If a question surprised you, the fuller context is on Laws &amp; NGOs, Myths, and Two Standards.</p>
+<p>
+  <a class="cta" href="laws-and-ngos.html" rel="noopener noreferrer">Laws &amp; NGOs</a>
+  <a class="cta secondary" href="myths.html" rel="noopener noreferrer">Myths</a>
+</p>
+
+
+
+</div>
+</main>
+
+<footer class="site-footer">
+  <p class="title">Sex work: One Industry, Two Standards</p>
+  <p>A CCHU9039 Sexuality and Culture project at The University of Hong Kong.</p>
+  <p>Made by Chan Hoi Kay Charlene, So Yee Yat Zoe, Lee Sum Wun, Ni Zihui, Ng Hei Yin, and Tong Lai Ho.</p>
+  <p><a href="sources.html">Sources</a></p>
+</footer>
+
+<script src="js/site.js"></script>
+<script>// Quiz option selection and answer reveal
+  document.querySelectorAll('.q').forEach(function(q) {
+    q.querySelectorAll('button.opt').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        q.querySelectorAll('button.opt').forEach(function(b) {
+          b.setAttribute('aria-pressed', 'false');
+        });
+        btn.setAttribute('aria-pressed', 'true');
+        var d = q.querySelector('details');
+        if (d) d.open = true;
+      });
+    });
+  });
+
+  // Ensures top-level page navigation works inside Wix Studio sandboxed iframes
+  document.querySelectorAll('a.cta').forEach(function(link) {
+    if (link.getAttribute('target') === '_blank') return;
+    link.addEventListener('click', function(e) {
+      var url = this.getAttribute('href');
+      if (!url) return;
+      e.preventDefault();
+      try {
+        window.location.href = url;
+      } catch (err) {
+        window.open(url, '_top');
+      }
+    });
+  });</script>
+</body>
+</html>

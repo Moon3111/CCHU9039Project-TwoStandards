@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laws and NGOs | One Industry, Two Standards</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<style>
+
+:root{--cream:#F6F1E8;--ink:#1A1A1A;--burgundy:#6B1D2A;--navy:#1C2A4A;--gold:#C4A35A;--blush:#E8D5C4;--white:#fff;}
+*{box-sizing:border-box}
+.site-main{width:100%;max-width:100%;overflow-x:hidden;margin:0;}
+.site-main{background:var(--cream);color:var(--ink);font-family:Inter,Helvetica,Arial,sans-serif;line-height:1.65;font-size:16px;}
+.wrap{width:100%;max-width:920px;margin:0 auto;padding:28px 24px 48px;min-width:0;}
+h1,h2,h3,p,li,a,button,summary,.cta,.card,.org,.source,.notice,.deck,.q,.result,.bar-top,.opts,.small{overflow-wrap:break-word;word-wrap:break-word;word-break:break-word;max-width:100%;}
+h1,h2,h3,.cta,button,a,summary{white-space:normal;}
+img,iframe,video,svg,.img{max-width:100%;}
+.img{width:100%;height:auto;display:block;margin:0 0 20px;}
+h1{font-family:"Playfair Display",Georgia,serif;font-weight:600;font-size:2.4rem;line-height:1.2;margin:0 0 12px;color:var(--navy);}
+h2{font-family:"Playfair Display",Georgia,serif;font-weight:600;font-size:1.55rem;margin:32px 0 12px;color:var(--burgundy);}
+h3{font-family:"Playfair Display",Georgia,serif;font-weight:600;font-size:1.2rem;margin:0 0 8px;color:var(--navy);}
+p{margin:0 0 16px;}
+.notice{font-size:.92rem;background:#fff;border-left:3px solid var(--gold);padding:12px 16px;margin:0 0 24px;color:#333;}
+.deck{font-size:1.15rem;color:#333;margin-bottom:20px;}
+.hero-rule{height:4px;width:80px;max-width:100%;background:linear-gradient(90deg,var(--burgundy),var(--gold),var(--navy));margin:0 0 22px;}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0 28px;min-width:0;}
+.card{background:#fff;border:1px solid var(--blush);padding:20px 22px;border-top:4px solid var(--burgundy);min-width:0;}
+.card:nth-child(2){border-top-color:var(--navy);}
+.cta{display:inline-block;background:var(--burgundy);color:#fff!important;text-decoration:none;padding:12px 20px;margin:8px 12px 8px 0;border-radius:2px;font-weight:500;box-sizing:border-box;}
+.cta.secondary{background:var(--navy);}
+.cta:hover{opacity:.9}
+.split{display:grid;grid-template-columns:1fr 4px 1fr;gap:0;margin:24px 0;min-width:0;max-width:100%;}
+.split .col{padding:24px;min-width:0;}
+.split .left{background:var(--burgundy);color:#fff;}
+.split .right{background:var(--navy);color:#fff;}
+.split .rule{background:var(--gold);}
+.split h2{color:var(--gold);margin-top:0;}
+.split p{color:#fff;}
+details{background:#fff;border:1px solid var(--blush);padding:14px 18px;margin:0 0 12px;}
+details summary{cursor:pointer;font-weight:600;color:var(--navy);}
+.q{background:#fff;border:1px solid var(--blush);padding:18px 20px;margin:0 0 16px;min-width:0;}
+.q p.stem{font-weight:600;margin-bottom:10px;}
+.opts{margin:0 0 10px;}
+.reveal{display:none;background:var(--blush);padding:12px 14px;margin-top:8px;}
+.reveal.show{display:block;}
+button.opt,button.pos{display:block;width:100%;text-align:left;margin:6px 0;padding:8px 12px;border:1px solid var(--blush);background:#fff;cursor:pointer;font:inherit;box-sizing:border-box;}
+button.opt:hover,button.pos:hover,button.opt[aria-pressed="true"],button.pos[aria-pressed="true"]{border-color:var(--gold);background:#fff8ee;}
+.spectrum{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0;min-width:0;}
+button.pos{width:auto;flex:1 1 120px;min-width:0;text-align:center;}
+.org,.source{background:#fff;border:1px solid var(--blush);padding:16px 18px;margin:0 0 14px;min-width:0;}
+a{color:var(--burgundy);}
+.small{font-size:.9rem;color:#444;}
+ul{padding-left:1.2em;}
+li{margin:0 0 10px;}
+#menti-wrap{width:100%;max-width:100%;min-height:620px;border:1px solid var(--blush);background:#fff;margin:0 0 16px;}
+#menti-frame{width:100%;max-width:100%;height:620px;border:0;background:#fff;display:block;}
+@media(max-width:700px){
+  .wrap{padding:20px 16px 48px;}
+  .cards{grid-template-columns:1fr;}
+  h1{font-size:1.85rem;}
+  .split{grid-template-columns:1fr;}
+  .split .rule{height:4px;width:100%;}
+  .split .col{padding:18px 16px;}
+  .card,.org,.source,.q,.result,.notice,details{padding-left:16px;padding-right:16px;}
+  .cta{display:block;width:100%;margin:8px 0;text-align:center;}
+  button.pos{flex:1 1 100%;width:100%;min-width:0;}
+  #menti-wrap{min-height:0;}
+  #menti-frame{height:480px;}
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="23 48.667 155.017 103.333" role="img" aria-label="One Industry, Two Standards">
+  <path fill="#000002" d="M23 100.334c0-28.535 23.132-51.667 51.667-51.667 28.534 0 51.666 23.132 51.666 51.667S103.201 152 74.667 152C46.132 152 23 128.869 23 100.334Z"/>
+  <path fill="#000002" d="M126.333 48.667a51.666 51.666 0 1 1 0 103.333V48.667Z"/>
+</svg></span>
+      <span class="brand-text">One Industry,<br>Two Standards</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <ul class="nav" id="site-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="first-impressions.html">First Impressions</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="laws-and-ngos.html" aria-current="page">Laws & NGOs</a></li>
+          <li><a href="myths.html">Myths</a></li>
+          <li><a href="two-standards.html">Two Standards</a></li>
+          <li><a href="voices.html">Voices</a></li>
+          <li><a href="sex-work-qa.html">Sex Work Q&A</a></li>
+          <li><a href="sources.html">Sources</a></li>
+    </ul>
+  </div>
+</header>
+
+<main class="site-main">
+
+<div class="wrap">
+
+<div class="hero-rule"></div>
+<h1>The law, and who offers support</h1>
+<p class="deck">Public debate often talks as if sex work were simply "legal" or "illegal" in Hong Kong. The picture is narrower than that, and it shapes women and men in different ways.</p>
+<p class="notice">In short: selling sex in a one-person setting is not, by itself, a crime in Hong Kong. Soliciting in public, and keeping or managing a vice establishment, are illegal under the Crimes Ordinance (Cap. 200).</p>
+<h2>What the law actually does</h2>
+<p>Selling sex or paying an adult for sex is not, by itself, a criminal offence in Hong Kong. The Crimes Ordinance (Cap. 200), Part XII, instead targets related activities, especially those that make the work public or organised.</p>
+<ul>
+<li>Soliciting, or loitering in order to solicit, for an immoral purpose in a public place or in view of the public is an offence (section 147). It can carry a level 3 fine and up to six months' imprisonment.</li>
+<li>Keeping, managing, or assisting in the management of a "vice establishment" is an offence (section 139).</li>
+<li>Premises are not treated as a vice establishment unless they are used wholly or mainly by two or more people for prostitution, or wholly or mainly for organising or arranging prostitution (section 117(3)). A single person selling sex from their own premises can fall outside that definition. Working with someone else in the same premises can bring the "vice establishment" rule into play.</li>
+<li>Knowingly living wholly or partly on the earnings of another person's prostitution is an offence (section 137).</li>
+<li>Displaying a sign that advertises prostitution is also restricted under the same part of the Ordinance.</li>
+<li>People visiting Hong Kong should also know that it is against the law for a visitor to take up work, including sex work, without an employment visa (Immigration Ordinance, Cap. 115).</li>
+</ul>
+<p>These are summaries for public education, not legal advice. Read the official text on the <a href="https://www.elegislation.gov.hk/hk/cap200" target="_blank" rel="noopener">Hong Kong e-Legislation page for Cap. 200</a>.</p>
+<h2>Why this matters for "two standards"</h2>
+<p>A legal form of work that must stay out of public view, and that becomes illegal if two people work together, can increase isolation and risk. Research and NGO reporting also suggest that women and men are not always policed, housed, or supported in the same networks. That is one reason a "free choice" story is not enough.</p>
+<h2>Organisations that work with sex workers</h2>
+<p>These groups speak from long-term work with sex workers. Link to their sites rather than speaking for them.</p>
+<div class="org">
+  <h3>1. Action for REACH OUT (青鳥)</h3>
+  <p><a href="https://www.afro.org.hk/" target="_blank" rel="noopener">https://www.afro.org.hk/</a></p>
+  <p>The first sex-worker support group in Hong Kong, established in 1993. It supports women in the sex industry, including local women and women from the Mainland, Thailand, and the Philippines, and does public education to reduce stigma.</p>
+  <p>Contact listed on their site: contact@afro.org.hk / (852) 2770 1065</p>
+</div>
+<div class="org">
+  <h3>2. Zi Teng (紫藤)</h3>
+  <p>A Hong Kong organisation concerned with the rights of women in sex work, including migrant women. It has provided outreach, legal and health information, and public education.</p>
+</div>
+<div class="org">
+  <h3>3. Midnight Blue</h3>
+  <p><a href="https://midnightbluehk.wixsite.com/midnightblue" target="_blank" rel="noopener">https://midnightbluehk.wixsite.com/midnightblue</a></p>
+  <p>A non-profit mutual-support network for male and transgender sex workers in Hong Kong. Their site includes information on health, the law, and support.</p>
+  <p>Contact listed on their site: info@mnbhk.org / 24-hour hotline +852 2493 4555</p>
+</div>
+<p>If you need advice about the law or your safety, contact a qualified adviser or one of the organisations above. This page cannot take that place.</p>
+
+</div>
+</main>
+
+<footer class="site-footer">
+  <p class="title">Sex work: One Industry, Two Standards</p>
+  <p>A CCHU9039 Sexuality and Culture project at The University of Hong Kong.</p>
+  <p>Made by Chan Hoi Kay Charlene, So Yee Yat Zoe, Lee Sum Wun, Ni Zihui, Ng Hei Yin, and Tong Lai Ho.</p>
+  <p><a href="sources.html">Sources</a></p>
+</footer>
+
+<script src="js/site.js"></script>
+
+</body>
+</html>

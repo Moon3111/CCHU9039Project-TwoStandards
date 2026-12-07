@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sex Work Q&A | One Industry, Two Standards</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<style>
+
+:root{--cream:#F6F1E8;--ink:#1A1A1A;--burgundy:#6B1D2A;--navy:#1C2A4A;--gold:#C4A35A;--blush:#E8D5C4;--white:#fff;}
+*{box-sizing:border-box}
+.site-main{width:100%;max-width:100%;overflow-x:hidden;margin:0;}
+.site-main{background:var(--cream);color:var(--ink);font-family:Inter,Helvetica,Arial,sans-serif;line-height:1.65;font-size:16px;}
+.wrap{width:100%;max-width:920px;margin:0 auto;padding:28px 24px 48px;min-width:0;}
+h1,h2,h3,p,li,a,button,summary,.cta,.card,.org,.source,.notice,.deck,.q,.result,.bar-top,.opts,.small{overflow-wrap:break-word;word-wrap:break-word;word-break:break-word;max-width:100%;}
+h1,h2,h3,.cta,button,a,summary{white-space:normal;}
+img,iframe,video,svg,.img{max-width:100%;}
+.img{width:100%;height:auto;display:block;margin:0 0 20px;}
+h1{font-family:"Playfair Display",Georgia,serif;font-weight:600;font-size:2.4rem;line-height:1.2;margin:0 0 12px;color:var(--navy);}
+h2{font-family:"Playfair Display",Georgia,serif;font-weight:600;font-size:1.55rem;margin:32px 0 12px;color:var(--burgundy);}
+h3{font-family:"Playfair Display",Georgia,serif;font-weight:600;font-size:1.2rem;margin:0 0 8px;color:var(--navy);}
+p{margin:0 0 16px;}
+.notice{font-size:.92rem;background:#fff;border-left:3px solid var(--gold);padding:12px 16px;margin:0 0 24px;color:#333;}
+.deck{font-size:1.15rem;color:#333;margin-bottom:20px;}
+.hero-rule{height:4px;width:80px;max-width:100%;background:linear-gradient(90deg,var(--burgundy),var(--gold),var(--navy));margin:0 0 22px;}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0 28px;min-width:0;}
+.card{background:#fff;border:1px solid var(--blush);padding:20px 22px;border-top:4px solid var(--burgundy);min-width:0;}
+.card:nth-child(2){border-top-color:var(--navy);}
+.cta{display:inline-block;background:var(--burgundy);color:#fff!important;text-decoration:none;padding:12px 20px;margin:8px 12px 8px 0;border-radius:2px;font-weight:500;box-sizing:border-box;}
+.cta.secondary{background:var(--navy);}
+.cta:hover{opacity:.9}
+.split{display:grid;grid-template-columns:1fr 4px 1fr;gap:0;margin:24px 0;min-width:0;max-width:100%;}
+.split .col{padding:24px;min-width:0;}
+.split .left{background:var(--burgundy);color:#fff;}
+.split .right{background:var(--navy);color:#fff;}
+.split .rule{background:var(--gold);}
+.split h2{color:var(--gold);margin-top:0;}
+.split p{color:#fff;}
+details{background:#fff;border:1px solid var(--blush);padding:14px 18px;margin:0 0 12px;}
+details summary{cursor:pointer;font-weight:600;color:var(--navy);}
+.q{background:#fff;border:1px solid var(--blush);padding:18px 20px;margin:0 0 16px;min-width:0;}
+.q p.stem{font-weight:600;margin-bottom:10px;}
+.opts{margin:0 0 10px;}
+.reveal{display:none;background:var(--blush);padding:12px 14px;margin-top:8px;}
+.reveal.show{display:block;}
+button.opt,button.pos{display:block;width:100%;text-align:left;margin:6px 0;padding:8px 12px;border:1px solid var(--blush);background:#fff;cursor:pointer;font:inherit;box-sizing:border-box;}
+button.opt:hover,button.pos:hover,button.opt[aria-pressed="true"],button.pos[aria-pressed="true"]{border-color:var(--gold);background:#fff8ee;}
+.spectrum{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0;min-width:0;}
+button.pos{width:auto;flex:1 1 120px;min-width:0;text-align:center;}
+.org,.source{background:#fff;border:1px solid var(--blush);padding:16px 18px;margin:0 0 14px;min-width:0;}
+a{color:var(--burgundy);}
+.small{font-size:.9rem;color:#444;}
+ul{padding-left:1.2em;}
+li{margin:0 0 10px;}
+#menti-wrap{width:100%;max-width:100%;min-height:620px;border:1px solid var(--blush);background:#fff;margin:0 0 16px;}
+#menti-frame{width:100%;max-width:100%;height:620px;border:0;background:#fff;display:block;}
+@media(max-width:700px){
+  .wrap{padding:20px 16px 48px;}
+  .cards{grid-template-columns:1fr;}
+  h1{font-size:1.85rem;}
+  .split{grid-template-columns:1fr;}
+  .split .rule{height:4px;width:100%;}
+  .split .col{padding:18px 16px;}
+  .card,.org,.source,.q,.result,.notice,details{padding-left:16px;padding-right:16px;}
+  .cta{display:block;width:100%;margin:8px 0;text-align:center;}
+  button.pos{flex:1 1 100%;width:100%;min-width:0;}
+  #menti-wrap{min-height:0;}
+  #menti-frame{height:480px;}
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="23 48.667 155.017 103.333" role="img" aria-label="One Industry, Two Standards">
+  <path fill="#000002" d="M23 100.334c0-28.535 23.132-51.667 51.667-51.667 28.534 0 51.666 23.132 51.666 51.667S103.201 152 74.667 152C46.132 152 23 128.869 23 100.334Z"/>
+  <path fill="#000002" d="M126.333 48.667a51.666 51.666 0 1 1 0 103.333V48.667Z"/>
+</svg></span>
+      <span class="brand-text">One Industry,<br>Two Standards</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <ul class="nav" id="site-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="first-impressions.html">First Impressions</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="laws-and-ngos.html">Laws & NGOs</a></li>
+          <li><a href="myths.html">Myths</a></li>
+          <li><a href="two-standards.html">Two Standards</a></li>
+          <li><a href="voices.html">Voices</a></li>
+          <li><a href="sex-work-qa.html" aria-current="page">Sex Work Q&A</a></li>
+          <li><a href="sources.html">Sources</a></li>
+    </ul>
+  </div>
+</header>
+
+<main class="site-main">
+
+<div class="wrap">
+
+<div class="hero-rule"></div>
+<h1>Sex Work Q&amp;A</h1>
+<p>Because this project did not interview sex workers, the questions below are a short summary of the public Sex Work Q&amp;A published by Action for REACH OUT (青鳥), a Hong Kong organisation that supports sex workers. They are not interviews we conducted, and they are not invented comments. The wording here is our summary; the full answers remain on their site.</p>
+<p class="small">Source: Action for REACH OUT (青鳥). <cite>Sex Work Q&amp;A</cite>. <a href="https://www.afro.org.hk/sexwork.php?id=13" target="_blank" rel="noopener">https://www.afro.org.hk/sexwork.php?id=13</a></p>
+
+<details>
+  <summary>Is visiting a sex worker a social problem?</summary>
+  <p>Action for REACH OUT argues that voluntary adult sex work, and an adult's choice to do this work, are not themselves a social problem. What becomes a social problem, on their account, is discrimination and prejudice toward sex workers.</p>
+</details>
+<details>
+  <summary>Why do sex workers enter the profession?</summary>
+  <p>Rather than giving one single reason, their Q&amp;A answers this through two first-person stories on their site. We do not retell those stories here; they can be read in the original Q&amp;A.</p>
+</details>
+<details>
+  <summary>Why is a pink light often on outside the workplace?</summary>
+  <p>They explain that current law and regulation make it hard to advertise sex work as other businesses would. A small pink light is used to signal the workplace to potential clients.</p>
+</details>
+<details>
+  <summary>Why is CCTV installed outside the door?</summary>
+  <p>They describe closed-circuit cameras as a safety and privacy measure: in a workplace where people often have to protect themselves, cameras can help screen visitors and make the setting safer.</p>
+</details>
+<details>
+  <summary>What is a pimp, and is working as an agent a problem?</summary>
+  <p>They use “pimp” (in their Chinese text, 「雞頭」) for someone who manages or arranges sex workers' work, and they question common stereotypes of these intermediaries.</p>
+</details>
+<details>
+  <summary>What risks do sex workers face with customers?</summary>
+  <p>They describe risks of violence in highly private work settings, including before a client enters that space, and the risk of being filmed or photographed without consent, which can have consequences beyond the image itself.</p>
+</details>
+<details>
+  <summary>If a customer has paid, can they ask for anything?</summary>
+  <p>They say payment does not buy that right. Sexual consent is still required and can be withdrawn, and a client does not own, control, or consume the worker's body. If a client behaves badly, the worker has the right to speak up.</p>
+</details>
+<details>
+  <summary>Can sex workers be sexually harassed?</summary>
+  <p>Yes. They say harassment can be physical, verbal, or psychological. Work tools such as websites, advertisements, and phone numbers can also expose people to harassing calls and insults.</p>
+</details>
+<details>
+  <summary>Have sex workers thought about changing careers?</summary>
+  <p>They note that sex work is often not treated as a lifelong career, and that changing jobs can be much harder than people assume.</p>
+</details>
+<details>
+  <summary>When do sex workers retire?</summary>
+  <p>They note that there is no single retirement age. Hong Kong living costs are high, and unlike many other workers, sex workers are often outside the Mandatory Provident Fund scheme, which makes retirement planning harder.</p>
+</details>
+<details>
+  <summary>Why do many overseas sex-worker organisations use a red umbrella?</summary>
+  <p>They link the red umbrella to international campaigns after serial killings of sex workers, as a symbol calling attention to violence against them and asking that it be ended.</p>
+</details>
+<details>
+  <summary>What are the advantages of decriminalising sex work?</summary>
+  <p>They point to (and have translated) reasons published by the Open Society Foundations for why decriminalising sex work can better protect the health and human rights of sex workers, their families, and communities.</p>
+</details>
+<details>
+  <summary>What is the “Swedish model”?</summary>
+  <p>They describe a 1999 Swedish legal change that criminalised buying sexual services, some intermediary activity, and running a brothel, while selling sexual services itself was not made illegal. This is often described as penalising the buyer rather than the seller. They also discuss the assumption behind that model: that buying sex is a form of exploitation of sex workers.</p>
+</details>
+
+<p><a class="cta" href="https://www.afro.org.hk/sexwork.php?id=13" target="_blank" rel="noopener">Read the full Q&amp;A on Action for REACH OUT</a></p>
+<p class="small">The original Q&amp;A is published by Action for REACH OUT and remains the source of record. Their site also has a disclaimer that the material is for general reference and is not a substitute for professional legal or medical advice.</p>
+
+</div>
+</main>
+
+<footer class="site-footer">
+  <p class="title">Sex work: One Industry, Two Standards</p>
+  <p>A CCHU9039 Sexuality and Culture project at The University of Hong Kong.</p>
+  <p>Made by Chan Hoi Kay Charlene, So Yee Yat Zoe, Lee Sum Wun, Ni Zihui, Ng Hei Yin, and Tong Lai Ho.</p>
+  <p><a href="sources.html">Sources</a></p>
+</footer>
+
+<script src="js/site.js"></script>
+
+</body>
+</html>
